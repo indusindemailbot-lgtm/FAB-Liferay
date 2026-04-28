@@ -1,0 +1,7 @@
+Bundle-Name: com.hrportal.uploadevibespdf
+Bundle-SymbolicName: com.hrportal.uploadevibespdf
+Bundle-Version: 1.0.0
+Export-Package: com.hrportal.uploadevibespdf.constants
+Provide-Capability:\
+	liferay.language.resources;\
+		resource.bundle.base.name="content.Language"

@@ -1,0 +1,5 @@
+Bundle-Name: Nomination Display Web
+Bundle-SymbolicName: com.hrportal.event.nomination.display
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *

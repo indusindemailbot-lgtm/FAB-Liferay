@@ -1,0 +1,6 @@
+Bundle-Name: Custom API Authenticator
+Bundle-SymbolicName: com.mycompany.auth.custom
+Bundle-Version: 1.0.0
+-dsannotations: *
+
+Import-Package: com.mysql.cj.jdbc;version="[8.1,9)",*

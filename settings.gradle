@@ -1,0 +1,45 @@
+
+pluginManagement {
+
+    repositories {
+
+        mavenLocal()
+
+        gradlePluginPortal()
+
+        maven { url "https://repository-cdn.liferay.com/nexus/content/groups/public" }
+//maven { url "https://repo.maven.apache.org/maven2/com/liferay/com.liferay.css.builder/3.1.5/com.liferay.css.builder-3.1.5.pom"}
+        mavenCentral()
+
+    }
+
+}
+ 
+apply plugin: "com.liferay.workspace"
+
+ 
+
+buildscript {
+
+    dependencies {
+
+        classpath group: "com.liferay", name: "com.liferay.gradle.plugins.workspace", version: "10.1.7"
+
+    }
+ 
+    repositories {
+
+        mavenLocal()
+ 
+        maven {
+
+            url "https://repository-cdn.liferay.com/nexus/content/groups/public"
+
+  //url "https://repo.maven.apache.org/maven2/com/liferay/com.liferay.css.builder/3.1.5/com.liferay.css.builder-3.1.5.pom"
+        
+        }
+
+    }
+
+}
+ 

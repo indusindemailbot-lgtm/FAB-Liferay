@@ -1,0 +1,6 @@
+Bundle-Name: search chatbox Web
+Bundle-SymbolicName: com.fab.search.chatbox.web
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *
+

@@ -1,0 +1,5 @@
+Bundle-Name: User Submissions Web
+Bundle-SymbolicName: com.hrportal.user.submissions
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *

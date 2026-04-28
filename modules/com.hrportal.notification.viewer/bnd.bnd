@@ -1,0 +1,5 @@
+Bundle-Name: notification viewer Web
+Bundle-SymbolicName: com.hrportal.notification.viewer
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *

@@ -1,0 +1,5 @@
+Bundle-Name: RNR Nomination Web
+Bundle-SymbolicName: com.hrportal.event.nomination.web
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *

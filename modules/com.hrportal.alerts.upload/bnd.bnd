@@ -1,0 +1,8 @@
+Bundle-Name: Alerts upload new	
+Bundle-SymbolicName: com.hrportal.alerts.upload
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *
+
+
+

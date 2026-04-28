@@ -1,0 +1,14 @@
+repositories {
+    flatDir { dirs 'libs' }
+}
+
+dependencies {
+    compileOnly files('libs/release.portal.api-7.4.3.129.jar')
+    compileOnly project(":modules:com.hrportal.event.nomination.service:com.hrportal.event.nomination.service-api")
+    compileOnly project(":modules:com.hrportal.event.nomination.service:com.hrportal.event.nomination.service-service")
+
+    compileOnly files('libs/javax.mail-1.6.2.jar')
+    compileOnly files('libs/javax.activation-1.2.0.jar')
+
+    compileInclude files('libs/mysql-connector-java-8.0.12.jar')
+}

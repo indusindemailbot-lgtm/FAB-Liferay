@@ -1,0 +1,7 @@
+Bundle-Name: pfp upload Web
+Bundle-SymbolicName: com.hrportal.pfp.upload
+Bundle-Version: 1.0.0
+-dsannotations: *
+
+Import-Package: com.mysql.cj.jdbc;version="[8.1,9)",*
+

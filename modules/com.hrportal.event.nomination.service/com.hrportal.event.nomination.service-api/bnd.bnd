@@ -1,0 +1,10 @@
+Bundle-Name: com.hrportal.event.nomination.service-api
+Bundle-SymbolicName: com.hrportal.event.nomination.service.api
+Bundle-Version: 1.0.0
+Export-Package:\
+	com.hrportal.event.nomination.service.exception,\
+	com.hrportal.event.nomination.service.model,\
+	com.hrportal.event.nomination.service.service,\
+	com.hrportal.event.nomination.service.service.persistence
+-check: EXPORTS
+-includeresource: META-INF/service.xml=../com.hrportal.event.nomination.service-service/service.xml

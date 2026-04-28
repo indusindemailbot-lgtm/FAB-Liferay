@@ -1,0 +1,15 @@
+repositories {
+    flatDir { dirs 'libs' }
+}
+
+dependencies {
+    // Liferay CE GA129 API (compile-time only)
+    compileOnly files('libs/release.portal.api-7.4.3.129.jar')
+
+    // JavaMail/Activation only for IDE compile; portal provides them at runtime
+    compileOnly files('libs/javax.mail-1.6.2.jar')
+    compileOnly files('libs/javax.activation-1.2.0.jar')
+
+    // ✅ Embed MySQL driver inside THIS bundle
+    compileInclude files('libs/mysql-connector-java-8.0.12.jar')
+}

@@ -1,0 +1,5 @@
+Bundle-Name: News upload
+Bundle-SymbolicName: com.hrportal.news.events.upload
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *

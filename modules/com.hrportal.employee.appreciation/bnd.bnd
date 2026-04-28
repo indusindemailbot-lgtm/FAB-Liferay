@@ -1,0 +1,7 @@
+Bundle-Name: Employee Appreciation Web
+Bundle-SymbolicName: com.mycompany.employee.appreciation
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *
+
+Export-Package: com.fab.employee.appreciation.service

@@ -1,0 +1,5 @@
+Bundle-Name: Test images
+Bundle-SymbolicName: com.test.image
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *

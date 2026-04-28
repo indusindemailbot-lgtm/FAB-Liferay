@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+
+<model-hints>
+	<model name="com.hrportal.event.nomination.service.model.Nomination">
+		<field name="nominationId" type="long" />
+		<field name="eventName" type="String" />
+		<field name="nomineeEmployeeId" type="String" />
+		<field name="nomineeName" type="String" />
+		<field name="nomineeDesignation" type="String" />
+		<field name="nominatorUserId" type="long" />
+		<field name="nominatorScreenName" type="String" />
+		<field name="nominationType" type="String" />
+		<field name="message" type="String" />
+		<field name="photoUuid" type="String" />
+		<field name="createDate" type="Date" />
+		<field name="modifiedDate" type="Date" />
+	</model>
+</model-hints>

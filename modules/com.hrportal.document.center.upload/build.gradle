@@ -1,0 +1,9 @@
+dependencies {
+    compileOnly group: "com.liferay.portal", name: "release.portal.api"
+
+
+    // JDBC driver is needed at runtime by your app server / Liferay,
+    // not embedded in this module. Keep it compileOnly here.
+    //compileOnly group: "mysql", name: "mysql-connector-java", version: "8.0.33"
+    
+}

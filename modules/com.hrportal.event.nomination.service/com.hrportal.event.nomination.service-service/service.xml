@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!DOCTYPE service-builder PUBLIC "-//Liferay//DTD Service Builder 7.4.0//EN" "http://www.liferay.com/dtd/liferay-service-builder_7_4_0.dtd">
+
+<service-builder dependency-injector="ds" package-path="com.hrportal.event.nomination.service">
+	<namespace>EVENT</namespace>
+
+	<entity name="Nomination" local-service="true" remote-service="false" table="RNR_Nomination">
+    <!-- Primary key is nominationId (bigint auto-increment) -->
+    <column name="nominationId" type="long" primary="true" />
+    <column name="eventName" type="String" />
+    <column name="nomineeEmployeeId" type="String" />
+    <column name="nomineeName" type="String" />
+    <column name="nomineeDesignation" type="String" />
+    <column name="nominatorUserId" type="long" />
+    <column name="nominatorScreenName" type="String" />
+    <column name="nominationType" type="String" /> <!-- SELF or MANAGER -->
+    <column name="message" type="String" />
+    <column name="photoUuid" type="String" /> <!-- optional -->
+    <column name="createDate" type="Date" />
+    <column name="modifiedDate" type="Date" />
+
+    <!-- finder to list nominations by event -->
+    <finder name="EventName" return-type="Collection">
+      <finder-column name="eventName" />
+    </finder>
+
+    <!-- finder to list nominations by nominator -->
+    <finder name="NominatorUser" return-type="Collection">
+      <finder-column name="nominatorUserId" />
+    </finder>
+  </entity>
+</service-builder>

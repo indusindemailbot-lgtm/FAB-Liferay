@@ -1,0 +1,5 @@
+Bundle-Name: Nomination Listing Web
+Bundle-SymbolicName: com.hrportal.event.nomination.listing
+Bundle-Version: 1.0.0
+-dsannotations: *
+Import-Package: *

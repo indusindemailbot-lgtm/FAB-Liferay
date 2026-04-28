@@ -1,0 +1,151 @@
+/* ================================
+   Design Tokens
+   ================================ */
+:root {
+  /* grayscale */
+  --grayscale-gray-1: #111827;
+  --grayscale-gray-2: #4b5563;
+  --grayscale-gray-4: #6b7280;
+  --grayscale-gray-7: #9ca3af;
+  --grayscale-gray-65: #e2e6ee;
+
+  /* brand */
+  --primary-blue-100: #1c6df4;
+  --primary-yellow-100: #ffc22b;
+
+  /* backgrounds */
+  --background-bg-1: #ffffff;
+
+  /* typography */
+  --font-20: 20px;
+  --font-16: 16px;
+  --font-14: 14px;
+
+  /* weights & rhythm */
+  --font-w-800: 800;
+  --font-w-700: 700;
+  --font-w-600: 600;
+  --font-w-500: 500;
+
+  --letter-spacing-3: 0.03em;
+}
+
+/* Load Barlow */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;800&display=swap');
+
+/* ================================
+   Appreciation Form
+   ================================ */
+.upload-form {
+  background-color: #F6F6F6;
+  font-family: 'Barlow', sans-serif;
+  font-weight: 500;
+  font-size: var(--font-16);
+  letter-spacing: var(--letter-spacing-3);
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 32px;
+  border-radius: 12px;
+}
+
+.upload-form .form-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.upload-form .form-col {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.upload-form .form-col label {
+  margin-bottom: 8px;
+  color: #333333;
+  font-size: var(--font-16);
+}
+
+.upload-form .form-col input[type="text"],
+.upload-form .form-col input[type="file"],
+.upload-form .form-col textarea {
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font: inherit;
+  transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+  background: #fff;
+}
+
+.upload-form .form-col textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.upload-form .form-col input:focus,
+.upload-form .form-col textarea:focus {
+  outline: none;
+  border-color: var(--primary-blue-100);
+  box-shadow: 0 0 0 3px rgba(28, 109, 244, 0.12);
+}
+
+.upload-form .button-group {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.upload-form .btn {
+  padding: 12px 28px;
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform .05s ease, box-shadow .15s ease, background-color .2s ease, color .2s ease;
+}
+
+.upload-form .btn:active {
+  transform: translateY(1px);
+}
+
+.upload-form .btn-upload {
+  background-color: #FFBE3F;
+  color: #000000;
+  box-shadow: 0 4px 12px rgba(255, 190, 63, 0.25);
+}
+
+.upload-form .btn-upload:hover {
+  background-color: #ffc95f;
+}
+
+.upload-form .btn-clear {
+  background-color: transparent;
+  color: #000000;
+  border: 1px solid #000000;
+}
+
+.upload-form .btn-clear:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.error-message {
+  margin-top: 16px;
+  color: #e03e2d;
+  text-align: center;
+}
+
+.success-message {
+  margin-top: 16px;
+  color: #0A7E07;
+  text-align: center;
+}
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+  .upload-form { margin: 24px 16px; padding: 24px; }
+  .upload-form .form-col { flex-basis: 100%; }
+}

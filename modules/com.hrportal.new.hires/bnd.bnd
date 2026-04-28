@@ -1,0 +1,9 @@
+Bundle-Name: New Hires Web
+Bundle-SymbolicName: com.hrportal.new.hires
+Bundle-Version: 1.0.0
+-dsannotations: *
+
+Import-Package: com.mysql.cj.jdbc;version="[8.1,9)",*
+
+Import-Package:  com.fab.employee.appreciation.service;version="[1.0,2.0)",*
+

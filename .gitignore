@@ -1,0 +1,38 @@
+# Liferay
+/bundles/
+/data/
+/logs/
+
+# Gradle
+/.gradle/
+/build/
+
+# IDEs
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+/node_modules/
+
+# Local-only Gradle config
+gradle-local.properties
+
+
+# Liferay build output
+**/bin/
+**/build/
+**/out/
+
+# Gradle
+/.gradle/
+
+# Local Gradle config
+gradle-local.properties

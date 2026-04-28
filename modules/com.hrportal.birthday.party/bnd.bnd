@@ -1,0 +1,9 @@
+Bundle-Name: Birthday Party Web
+Bundle-SymbolicName: com.mycompany.birthday.party
+Bundle-Version: 1.0.0
+-dsannotations: *
+
+Import-Package: com.mysql.cj.jdbc;version="[8.1,9)",*
+
+Import-Package:  com.fab.employee.appreciation.service;version="[1.0,2.0)",*
+

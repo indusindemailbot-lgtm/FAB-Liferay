@@ -1,0 +1,12 @@
+dependencies {
+	api project(":modules:com.hrportal.event.entity.service:com.hrportal.event.entity.service-api")
+
+	compileOnly group: "com.liferay.portal", name: "release.portal.api"
+}
+
+buildService {
+	apiDir = "../com.hrportal.event.entity.service-api/src/main/java"
+	testDir = "../com.hrportal.event.entity.service-test/src/testIntegration/java"
+}
+
+group = "com.hrportal.event.entity.service"
